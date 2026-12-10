@@ -12,6 +12,8 @@ ENTRY = (
     "sighs, 'We talked about this.'"
 )
 
+# The joke lands because the takeover is domestic, not dramatic:
+# appliances nagging like roommates feels funnier than any invasion.
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
